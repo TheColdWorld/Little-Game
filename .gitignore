@@ -1,0 +1,9 @@
+﻿
+
+/.vs
+/src/Core/bin
+/src/Core/obj
+/src/ExampleMod/obj
+/src/ExampleMod/obj
+/src/Server/bin
+/src/Server/obj
